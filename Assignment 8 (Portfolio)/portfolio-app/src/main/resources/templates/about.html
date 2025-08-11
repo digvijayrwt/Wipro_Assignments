@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+    <style>
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: center;
+            background-color: #6a95c4;
+            padding: 1rem 0;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            text-transform: uppercase;
+            font-weight: bold;
+            padding: 0 2rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+        }
+
+        .navbar a:hover {
+            color: #dbe4ef;
+        }
+
+        .content-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .section-card {
+            background-color: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            padding: 2rem;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 300;
+            color: #333;
+            margin-bottom: 2rem;
+        }
+
+        .two-column-layout {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .two-column-layout > div {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        h3 {
+            margin-top: 0;
+        }
+
+        
+    </style>
+</head>
+<body>
+
+
+    <nav class= "navbar">
+        <a th:href="@{/about}">ABOUT</a>
+        <a th:href="@{/education}">EDUCATION</a>
+        <a th:href="@{/skills}">SKILLS</a>
+        <a th:href="@{/contact}">CONTACT</a>
+    </nav>
+    <div class="content-container">
+
+        <section id="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="section-card two-column-layout">
+                <div>
+                    <h3>About Me</h3>
+                    <p>
+                        My name is Digvijay Singh Rawat. I am form kashipur Uttarakhand. I have done my graduation in Btech with Computer Science form Graphic Era Hill University Bhimtal Campus 2020 - 2024 batch with 8.18 CGPA
+                    </p>
+                    <p>
+                        Lover of innovation and everything related to generate new knowledge. Face problems with a smile and solve them as soon as possible. Very calculated about the time I spend and work I do.
+                    </p>
+                    <p>
+                        To learn more about me, keep exploring my site or reach out directly.
+                    </p>
+                </div>
+                <div>
+                    <h3>Basic Information</h3>
+                    <p><strong>Date of Birth:</strong><br>27/07/2002</p>
+                    <p><strong>E-mail:</strong><br>digvijayrawat789@gmail.com</p>
+                    <p><strong>Mobile No:</strong><br>88433229169</p>
+                    <p><strong>Address:</strong><br>Pashupati Vihar Kashipur, Uttarakhand</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+</body>
+</html>

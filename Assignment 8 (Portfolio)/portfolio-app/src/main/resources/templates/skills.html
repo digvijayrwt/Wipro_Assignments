@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Skills</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+        }
+
+        nav {
+            background-color: #87B4E7;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 14px 24px;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            background-color: #6699cc;
+        }
+
+        h1 {
+            text-align: center;
+            margin: 40px 0 20px;
+            font-size: 28px;
+        }
+
+        .skills-box {
+            width: 400px;
+            margin: 0 auto;
+            background-color: #2E4E4E;
+            color: white;
+            padding: 20px 40px;
+            border-radius: 6px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .skills-box ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .skills-box li {
+            margin: 10px 0;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a th:href="@{/about}">ABOUT</a>
+        <a th:href="@{/education}">EDUCATION</a>
+        <a th:href="@{/skills}">SKILLS</a>
+        <a th:href="@{/contact}">CONTACT</a>
+    </nav>
+
+    <h1>SKILLS</h1>
+
+    <div class="skills-box">
+        <ul>
+            <li>JAVA</li>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>BOOTSTRAP</li>
+            <li>JAVASCRIPT</li>
+            <li>TYPESCRIPT</li>
+            <li>ANGULAR</li>
+        </ul>
+    </div>
+</body>
+</html>
